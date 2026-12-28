@@ -1,10 +1,13 @@
-const CACHE_NAME = "cat-health-v16";
+const CACHE_NAME = "cat-health-v17";
 const SHELL_ASSETS = [
   "./",
   "./index.html",
   "./manifest.json",
-  "./icons/icon-192.png",
-  "./icons/icon-512.png",
+  "./icons/icon.svg",
+  "./icons/mosterd-192.png",
+  "./icons/mosterd-512.png",
+  "./icons/mosterd-apple-180.png",
+  "./icons/mosterd-favicon-32.png",
 ];
 
 self.addEventListener("install", (event) => {

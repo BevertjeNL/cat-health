@@ -34,8 +34,11 @@
 " />
 
 <link rel="manifest" href="manifest.json" />
-<meta name="theme-color" content="#D97757" />
-<link rel="apple-touch-icon" href="icons/apple-touch-icon.png" />
+<meta name="theme-color" content="#4d3a10" />
+<link rel="icon" href="icons/mosterd-favicon.ico" sizes="16x16 32x32 48x48" />
+<link rel="icon" type="image/png" sizes="32x32" href="icons/mosterd-favicon-32.png" />
+<link rel="icon" type="image/svg+xml" href="icons/icon.svg" />
+<link rel="apple-touch-icon" sizes="180x180" href="icons/mosterd-apple-180.png" />
 <meta name="apple-mobile-web-app-capable" content="yes" />
 <meta name="apple-mobile-web-app-status-bar-style" content="default" />
 <meta name="apple-mobile-web-app-title" content="Huisdierzorg" />
@@ -1442,6 +1445,12 @@
     max-width: 380px;
   }
 
+  .auth-app-icon {
+    display: block;
+    margin: 0 auto 12px;
+    border-radius: 20px;
+  }
+
   #authScreen h1 {
     font-size: 1.3rem;
     text-align: center;
@@ -1701,7 +1710,8 @@
 
 <div id="authScreen" style="display:none;">
   <div class="card">
-    <h1 data-i18n="authTitle">🐾 Huisdiergezondheid</h1>
+    <img class="auth-app-icon" src="icons/mosterd-192.png" width="88" height="88" alt="" />
+    <h1 data-i18n="authTitle">Huisdiergezondheid</h1>
     <p class="hint-text" id="authSubtitle" data-i18n="authSubtitle">Log in om verder te gaan.</p>
     <form class="entry-form" id="loginForm">
       <div>
@@ -1725,7 +1735,7 @@
   <div class="header-bar">
     <div class="pet-header-row">
       <button type="button" class="pet-switch-btn" id="petSwitchBtn" onclick="openPetMenu()">
-        <span id="appTitle">🐾 Huisdier</span>
+        <span id="appTitle">Huisdier</span>
         <span class="caret">▾</span>
       </button>
     </div>
@@ -3251,7 +3261,7 @@
 
   const I18N = {
     en: {
-      authTitle: "🐾 Pet Health",
+      authTitle: "Pet Health",
       authSubtitle: "Log in to continue.",
       authSubtitleSignup: "Create an account.",
       authEmailLabel: "Email address",
@@ -3351,7 +3361,7 @@
       btnExportData: "Download export",
     },
     de: {
-      authTitle: "🐾 Tiergesundheit",
+      authTitle: "Tiergesundheit",
       authSubtitle: "Melde dich an, um weiterzugehen.",
       authSubtitleSignup: "Konto erstellen.",
       authEmailLabel: "E-Mail-Adresse",
