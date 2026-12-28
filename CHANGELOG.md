@@ -1,3 +1,10 @@
+# [1.22.0](https://github.com/BevertjeNL/cat-health/compare/v1.21.1...v1.22.0) (2026-12-28)
+
+
+### Features
+
+* nieuw mosterdkleurig katicoon op beginscherm, tabbladen en inlogscherm ([f18025c](https://github.com/BevertjeNL/cat-health/commit/f18025cd281714aa27ce9ec0094a260d15aee5aa))
+
 ## [1.21.1](https://github.com/BevertjeNL/cat-health/compare/v1.21.0...v1.21.1) (2026-11-20)
 
 
